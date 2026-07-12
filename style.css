@@ -1,0 +1,45 @@
+*{
+margin: 0px;
+padding: 0px;
+}
+.box{
+    background-color: red;
+width: 558px;
+height: 452px;
+}
+.parent{
+    display: flex;
+    gap: 190px;
+    justify-content: center;
+    align-items: center;
+    height: 600px;
+}
+.nav{
+display: flex;
+gap: 124px;
+justify-content: center;
+}
+.fut{
+display: flex;
+gap: 124px;
+justify-content: center;
+}
+.text{
+    text-align: center;
+    font-size: 64px;
+    margin-top: 135px;
+}
+.Left{
+    text-align: center;
+        font-size: 64px;
+    color: white;
+    font-weight: 700px;
+    margin-top: 187px;
+}
+.Right{
+    text-align: center;
+        font-size: 64px;
+    color: white;
+    font-weight: 700px;
+    margin-top: 187px
+}
